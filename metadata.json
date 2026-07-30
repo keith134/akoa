@@ -1,0 +1,6 @@
+{
+  "name": "The Three-Color Draw",
+  "description": "An interactive presentation and probability simulator exploring Pólya's 4-step strategy for the three-color draw problem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
